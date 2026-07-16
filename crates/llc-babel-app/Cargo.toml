@@ -1,0 +1,20 @@
+[package]
+name = "llc-babel-app"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+rust-version.workspace = true
+
+[[bin]]
+name = "llc-babel"
+path = "src/main.rs"
+
+[dependencies]
+eframe.workspace = true
+llc-babel-core = { path = "../llc-babel-core" }
+llc-babel-windows = { path = "../llc-babel-windows" }
+tokio.workspace = true
+tokio-util.workspace = true
+
+[lints]
+workspace = true
