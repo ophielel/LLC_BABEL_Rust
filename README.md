@@ -8,10 +8,11 @@ LLC BABEL Rust 是 [LLC_BABEL](https://github.com/LocalizeLimbusCompany/LLC_BABE
 
 - 原项目：[LocalizeLimbusCompany/LLC_BABEL](https://github.com/LocalizeLimbusCompany/LLC_BABEL)
 - 原作者与维护组织：ZengXiaoPi、都市零协会汉化组（LocalizeLimbusCompany）及原项目贡献者
+- Rust 实现维护者：[ophielel](https://github.com/ophielel)
 - 本实现参考并延续原项目的业务域名、测速流程、hosts 标记和安全约束
 - 本仓库是独立维护的 Rust 实现，不代表原项目维护者发布的官方版本；本仓库的问题请勿直接提交到原项目
 
-感谢原项目作者及所有贡献者完成 LLC BABEL 的设计与实现。原项目的版权声明和 MIT License 已保留在本仓库的 [`LICENSE`](LICENSE) 中。
+感谢原项目作者及所有贡献者完成 LLC BABEL 的设计与实现。原项目版权声明继续保留，本 Rust 实现维护者的版权声明也已加入本仓库的 [`LICENSE`](LICENSE)。
 
 ## 功能
 
@@ -95,7 +96,7 @@ scripts/package.ps1         Release 构建与本地打包脚本
 
 ## 许可证与第三方组件
 
-本仓库中源自原项目或依据原项目改写的自有源码继续采用原项目的 [MIT License](LICENSE)。使用、修改或再分发时必须保留原版权声明和 MIT 许可证文本。本仓库不会改变原项目或任何第三方组件的许可条件。
+本仓库中源自原项目或依据原项目改写的部分继续保留原项目版权声明；Rust 实现的新增修改由 ophielel 维护。两部分自有源码均采用 [MIT License](LICENSE)。使用、修改或再分发时必须保留相应版权声明和 MIT 许可证文本。本仓库不会改变原项目或任何第三方组件的许可条件。
 
 `CFST/cfst.exe` 来自 [XIU2/CloudflareSpeedTest](https://github.com/XIU2/CloudflareSpeedTest)，以独立进程方式调用，仍遵循 [GNU GPL v3.0](https://github.com/XIU2/CloudflareSpeedTest/blob/master/LICENSE)。本仓库的 MIT License 不适用于该可执行文件；再分发包含它的软件包时，分发者必须自行满足 GPLv3 的许可证文本、对应源码及其他传递要求。
 
